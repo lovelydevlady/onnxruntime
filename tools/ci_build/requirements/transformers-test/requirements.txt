@@ -1,12 +1,12 @@
 # packages used by transformers python unittest
 packaging
 # protobuf and numpy is same as tools/ci_build/github/linux/docker/scripts/manylinux/requirements.txt
-protobuf==4.21.12
+protobuf==5.29.6
 numpy==1.21.6 ; python_version < '3.9'
-numpy==2.0.0 ; python_version >= '3.9'
+numpy==2.4.4 ; python_version >= '3.9'
 torch>=2.6.0
 coloredlogs==15.0
-transformers==4.48.0
+transformers==4.53.0
 parameterized>=0.8.1
 sentencepiece
 psutil
