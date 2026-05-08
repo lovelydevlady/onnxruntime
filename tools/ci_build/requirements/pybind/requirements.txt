@@ -1,8 +1,8 @@
 setuptools
 flatbuffers
-wheel==0.45.1
+wheel==0.46.2
 pytest
-numpy>=1.19.0
+numpy>=2.4.4
 sympy>=1.10
 packaging
 cerberus
